@@ -1,1 +1,1 @@
-vless://50414e45-4c5f-5a45-5553-3491f38fc8f6@104.21.75.4:443?encryption=none&fp=firefox&host=rezblheru5ds.8cznx9eeukls.workers.dev&path=/stream/PANEL_ZEUS/3491f38fc8f6/loc-0&security=tls&sni=rezblheru5ds.8cznx9eeukls.workers.dev&type=ws#v2go%20%7C%20%F0%9F%87%B9%F0%9F%87%B7%20TR%20%7C%20VLESS%20%7C%20483
+vless://f961f022-999a-4ab0-b875-d19c03ad2c1c@168.113.142.223:443?alpn=h2&mode=auto&path=%2F&security=tls&sni=f961f022.ferrin.uk&type=xhttp&fp=edge#v2go%20%7C%20%F0%9F%87%B9%F0%9F%87%B7%20TR%20%7C%20VLESS%20%7C%20240

@@ -1,1 +1,1 @@
-vless://f961f022-999a-4ab0-b875-d19c03ad2c1c@168.113.142.223:443?alpn=h2&mode=auto&path=%2F&security=tls&sni=f961f022.ferrin.uk&type=xhttp&fp=edge#v2go%20%7C%20%F0%9F%87%B9%F0%9F%87%B7%20TR%20%7C%20VLESS%20%7C%20240
+vless://89957791-e6ac-4c07-a2b2-ea0af997a433@v2new.nimbaha9.ir:8080?path=%2FXDS45&security=none&encryption=none&host=v2new.nimbaha9.ir&type=ws#v2go%20%7C%20%F0%9F%87%B9%F0%9F%87%B7%20TR%20%7C%20VLESS%20%7C%20371

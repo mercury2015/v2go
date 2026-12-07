@@ -1,2 +1,0 @@
-vless://0a6d793d-c0a7-4085-ab1e-7a8273c6516e@196.240.4.23:443?security=tls&sni=0a6d793d.ferrin.uk&alpn=h2&fp=firefox&type=xhttp&path=%2F&mode=auto#v2go%20%7C%20%F0%9F%87%B9%F0%9F%87%B7%20TR%20%7C%20VLESS%20%7C%20237
-vless://4c922a45-0f84-449e-8bc9-99d9e2b7cf06@196.240.4.22:443?encryption=none&security=tls&sni=4c922a45.ferrin.uk&type=xhttp#v2go%20%7C%20%F0%9F%87%B9%F0%9F%87%B7%20TR%20%7C%20VLESS%20%7C%20238

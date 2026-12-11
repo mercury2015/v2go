@@ -1,1 +1,1 @@
-vless://400a9bd2-6399-46c6-9f53-8cb8ffb2ba81@31.59.169.173:443?encryption=none&security=reality&sni=31-59-169-173.sslip.io&fp=chrome&pbk=QVq6xjHAVdgdRojPFArpW13c1wnAm_GevlFzZPXCuz8&sid=f3893dce87b95694&type=grpc&serviceName=grpc&mode=gun#v2go%20%7C%20%F0%9F%87%AE%F0%9F%87%B7%20IR%20%7C%20VLESS%20%7C%20290
+vless://01af98a1-d636-45ef-91f7-379392b89d82@ser4.plasmoon.ir:2070?security=tls&alpn=http%2F1.1&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=tun2.plasmoon.ir#v2go%20%7C%20%F0%9F%87%AE%F0%9F%87%B7%20IR%20%7C%20VLESS%20%7C%20165

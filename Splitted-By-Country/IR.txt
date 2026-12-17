@@ -1,1 +1,1 @@
-ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206ZlowSkNvU05JemxhVmJQaTI3SnRYTVpjemJLbmFsSVZBbWtXcHZBbE1NVT06SUxReEd2d29jbk9Zb29TeFBXOW9OcjVyN3NISTZtN1MwMDVpeFBkR04vUT0@193.58.119.99:3023#v2go%20%7C%20%F0%9F%87%AE%F0%9F%87%B7%20IR%20%7C%20SS%20%7C%20765
+vless://9955847f-fa71-4179-8123-1a30c275f51a@api2.safebridge.ir:8443?alpn=http%2F1.1&fp=random&host=uk.safebridge.ir&path=%2F&security=tls&sni=uk.safebridge.ir&type=ws#v2go%20%7C%20%F0%9F%87%AE%F0%9F%87%B7%20IR%20%7C%20VLESS%20%7C%20494

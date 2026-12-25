@@ -1,2 +1,0 @@
-vless://93cc7931-1c48-4377-a341-6f28e7e58d64@45.135.235.255:443?security=tls&type=ws&path=%2FNxEvrDKOG7eWhZ20&host=worker3.coxiy35895.workers.dev&packetEncoding=xudp&sni=worker3.coxiy35895.workers.dev&fp=firefox#v2go%20%7C%20%F0%9F%87%A7%F0%9F%87%BF%20BZ%20%7C%20VLESS%20%7C%20868
-vless://fc8c97f4-2864-4ded-9c16-c0393c49831a@45.135.235.255:443?encryption=none&security=tls&sni=worker3.hefil40378.workers.dev&fp=chrome&type=ws&path=%2FFVY1GD1e5FxKmN08&host=worker3.hefil40378.workers.dev#v2go%20%7C%20%F0%9F%87%A7%F0%9F%87%BF%20BZ%20%7C%20VLESS%20%7C%20872

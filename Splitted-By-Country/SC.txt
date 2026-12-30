@@ -1,1 +1,0 @@
-vless://telegram-chaNNEL-probabblynot@155.212.240.131:2083?alpn=http/1.1&encryption=none&fp=chrome&host=ovhgermany.fazelextremeisreal.com&path=/@probabblynot&security=tls&sni=Ovhgermany.faZeleXtremEisreaL.coM&type=ws#v2go%20%7C%20%F0%9F%87%B8%F0%9F%87%A8%20SC%20%7C%20VLESS%20%7C%201331
